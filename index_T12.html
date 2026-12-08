@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programa de cálculo geométrico-vectorial y evaluador financiero-lógico</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Programa de cálculo geométrico-vectorial y evaluador financiero-lógico</h1>
+    <p>Proyecto integrador · Primer semestre · Luis García Serrano · Grupo 1°B</p>
+  </header>
+  <nav>
+    <a href="#objetivo">Objetivo</a>
+    <a href="#problematica">Problemática</a>
+    <a href="#metodologia">Metodología</a>
+    <a href="#integrantes">Integrantes</a>
+    <a href="#analisis">Resultados</a>
+    <a href="#conclusion">Conclusión</a>
+  </nav>
+  <main>
+    <!-- T03 -->
+    <section id="objetivo">
+      <h2>Objetivo</h2>
+      <p>Desarrollar en Java dos módulos: uno que calcula la variación de posición y la distancia entre dos puntos de un plano cartesiano, y otro que evalúa la tasa de impuesto en la compra de equipo informático, aplicando la metodología de las 6D.</p>
+    </section>
+    <section id="problematica">
+      <h2>Problemática</h2>
+      <p><strong>Módulo geométrico-vectorial.</strong> Se necesita calcular la distancia entre un punto A y un punto B para crear un sistema de navegación/GPS que utilice esa distancia. Las entradas son las coordenadas x1, y1, x2, y2 y las salidas son los incrementos en X y Y y la magnitud del vector.</p>
+      <p><strong>Módulo financiero-lógico.</strong> Un instituto busca reemplazar su equipo viejo y necesita evaluar la compra más eficiente, buscando un descuento. El módulo determina la tasa de impuesto (0 %, 8 % o 16 %) según si el comprador es estudiante acreditado y si el equipo pertenece al catálogo educativo.</p>
+    </section>
+
+    <!-- T04 -->
+    <section id="metodologia">
+      <h2>Metodología</h2>
+      <p>Se aplicó la metodología de las 6D:</p>
+      <ol>
+        <li><strong>Descripción del problema:</strong> se identificó qué necesita cada módulo.</li>
+        <li><strong>Definición de la solución:</strong> se definieron entradas, procesos y salidas (fórmulas de incremento y distancia; lógica p AND q, p XOR q y NOT (p OR q)).</li>
+        <li><strong>Diseño de la solución:</strong> se elaboraron diagramas de flujo de ambos módulos.</li>
+        <li><strong>Desarrollo de la solución:</strong> se programaron en Java con <code>Scanner</code>, <code>Math.sqrt</code> y estructuras condicionales.</li>
+        <li><strong>Depuración y pruebas:</strong> diez casos manuales por problema, con cálculo previo y comparación con el resultado del programa.</li>
+        <li><strong>Documentación:</strong> README de cada problema, casos de prueba y esta página.</li>
+      </ol>
+      <p>El trabajo se organizó en el repositorio con ramas y Pull Requests; las tareas están en <a href="TAREAS.md">TAREAS.md</a>.</p>
+    </section>
+
+    <!-- T05 -->
+    <section id="integrantes">
+      <h2>Integrantes</h2>
+      <div class="tabla-scroll">
+        <table>
+          <thead>
+            <tr><th>Foto</th><th>Nombre</th><th>Matrícula</th><th>Correo institucional</th><th>Página personal</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><img src="img/integrantes/luis-garcia.jpg" alt="Foto de Luis García Serrano"></td>
+              <td>Luis García Serrano</td>
+              <td>260110794</td>
+              <td><a href="mailto:260110794@itsoeh.edu.mx">260110794@itsoeh.edu.mx</a></td>
+              <td>Pendiente <!-- Cuando la crees: <a href="https://260110794-ai.github.io/">260110794-ai.github.io</a> --></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- T12 -->
+    <section id="analisis">
+      <h2>Análisis de resultados</h2>
+
+      <h3>Problema 1: módulo financiero-lógico</h3>
+      <p>Se ejecutaron 10 casos de prueba y los 10 coincidieron con el cálculo manual. Los cuatro primeros cubren las cuatro combinaciones de p y q (0 %, 8 %, 8 % y 16 %); los casos 5 y 6 prueban precio cero y los casos 7 a 10 prueban redondeo con decimales y montos grandes. Los montos se compararon con dos decimales.</p>
+      <p><a href="problemas/problema-1/pruebas/casos-prueba.md">Ver casos de prueba del problema 1</a></p>
+
+      <h3>Problema 2: módulo geométrico-vectorial</h3>
+      <p>Se ejecutaron 10 casos de prueba y los 10 coincidieron con el cálculo manual. Incluyen triángulos conocidos (3-4-5 y 6-8-10), puntos iguales, vectores horizontal y vertical, coordenadas negativas, decimales y valores grandes. Se compararon dos decimales.</p>
+      <p><a href="problemas/problema-2/pruebas/casos-prueba.md">Ver casos de prueba del problema 2</a></p>
+
+      <h3>Dificultades encontradas</h3>
+      <ul>
+        <li>Los mensajes de captura del programa geométrico nombraban mal las coordenadas; se corrigieron para pedir x1, y1, x2 y y2 en orden.</li>
+        <li>Los acentos y signos de interrogación se veían como caracteres extraños en la consola; se usó texto sin acentos en los mensajes del programa.</li>
+      </ul>
+
+      <h3>Limitaciones de la solución</h3>
+      <ul>
+        <li>El módulo financiero solo acepta 1 o 0 para las condiciones y no maneja letras como entrada.</li>
+        <li>El módulo geométrico trabaja solo en 2D y no valida entradas que no sean numéricas.</li>
+        <li>Los resultados se muestran con dos decimales.</li>
+      </ul>
+    </section>
+
+    <section id="conclusion">
+      <h2>Conclusión</h2>
+      <p>Se cumplió el objetivo: ambos módulos funcionan y los 20 casos de prueba coincidieron con el cálculo manual, lo que muestra que la lógica de la tasa de impuesto y las fórmulas de incremento y distancia están bien aplicadas.</p>
+      <p>El proyecto permitió aplicar condicionales, operadores lógicos y funciones matemáticas en Java, además de usar Git y GitHub con ramas y Pull Requests. Como mejora, se podría validar mejor la entrada del usuario y ampliar el módulo geométrico a tres dimensiones.</p>
+    </section>
+  </main>
+  <footer>
+    <p>Proyecto de primer semestre · <a href="https://github.com/260110794-ai/proyecto-1b">Repositorio</a></p>
+  </footer>
+</body>
+</html>
